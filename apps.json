@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://github.com/frappe/erpnext.git",
+    "branch": "version-16"
+  },
+  {
+    "url": "https://github.com/resilient-tech/india-compliance.git",
+    "branch": "version-16"
+  },
+  {
+    "url": "https://github.com/frappe/hrms.git",
+    "branch": "version-16"
+  },
+  {
+    "url": "https://github.com/frappe/payments.git",
+    "branch": "develop"
+  },
+  {
+    "url": "https://github.com/frappe/lms.git",
+    "branch": "develop"
+  }
+]

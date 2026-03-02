@@ -1,0 +1,38 @@
+# Core utilities
+curl
+git
+vim
+less
+file
+jq
+
+# Nginx (for the frontend proxy container)
+nginx
+gettext-base
+
+# WeasyPrint dependencies (PDF generation)
+libpango-1.0-0
+libharfbuzz0b
+libpangoft2-1.0-0
+libpangocairo-1.0-0
+
+# Chromium headless (for PDF via Chrome)
+chromium-headless-shell
+
+# Database backup tool
+restic
+gpg
+
+# MariaDB client (bench commands need this to talk to DB)
+mariadb-client
+
+# PostgreSQL client (optional, if using Postgres instead)
+libpq-dev
+postgresql-client
+
+# Healthcheck utility (wait for services to be ready)
+wait-for-it
+
+# MIME type detection
+media-types
+

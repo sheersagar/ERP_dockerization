@@ -1,0 +1,41 @@
+# General build tools
+wget
+gcc
+build-essential
+
+# For psycopg2 (PostgreSQL driver)
+libpq-dev
+
+# For cryptography, cffi, etc.
+libffi-dev
+
+# For Pillow (image processing)
+liblcms2-dev
+libtiff5-dev
+libwebp-dev
+
+# For python-ldap (LDAP authentication)
+libldap2-dev
+libsasl2-dev
+
+# For mysqlclient (MariaDB driver)
+libmariadb-dev
+
+# For pkg-config based builds
+pkg-config
+
+# Redis CLI tools (for bench doctor, etc.)
+redis-tools
+
+# For readline in Python shell
+rlwrap
+
+# For Tkinter (some Python libs need this)
+tk8.6-dev
+
+# For cron-based tasks during build
+cron
+
+# For pandas and compression libs
+libbz2-dev
+
